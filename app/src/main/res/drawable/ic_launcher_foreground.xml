@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Edges (connections between memory nodes) -->
+    <group android:name="edges">
+        <path android:pathData="M54,54 L54,30" android:strokeColor="#CCFFFFFF" android:strokeWidth="2.2" android:strokeLineCap="round" />
+        <path android:pathData="M54,54 L78,40" android:strokeColor="#CCFFFFFF" android:strokeWidth="2.2" android:strokeLineCap="round" />
+        <path android:pathData="M54,54 L77,70" android:strokeColor="#CCFFFFFF" android:strokeWidth="2.2" android:strokeLineCap="round" />
+        <path android:pathData="M54,54 L40,78" android:strokeColor="#CCFFFFFF" android:strokeWidth="2.2" android:strokeLineCap="round" />
+        <path android:pathData="M54,54 L30,52" android:strokeColor="#CCFFFFFF" android:strokeWidth="2.2" android:strokeLineCap="round" />
+        <path android:pathData="M30,52 L54,30" android:strokeColor="#80FFFFFF" android:strokeWidth="1.6" android:strokeLineCap="round" />
+        <path android:pathData="M78,40 L77,70" android:strokeColor="#80FFFFFF" android:strokeWidth="1.6" android:strokeLineCap="round" />
+        <path android:pathData="M40,78 L77,70" android:strokeColor="#80FFFFFF" android:strokeWidth="1.6" android:strokeLineCap="round" />
+        <path android:pathData="M30,52 L40,78" android:strokeColor="#80FFFFFF" android:strokeWidth="1.6" android:strokeLineCap="round" />
+        <path android:pathData="M54,30 L78,40" android:strokeColor="#80FFFFFF" android:strokeWidth="1.6" android:strokeLineCap="round" />
+    </group>
+
+    <!-- Satellite nodes -->
+    <path android:fillColor="#FFFFFFFF" android:pathData="M54,24 m-5,0 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M78,40 m-5,0 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M77,70 m-5,0 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M40,78 m-5,0 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M28,52 m-5,0 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0z" />
+
+    <!-- Central node (the memory core) -->
+    <path android:fillColor="#FFB388FF" android:pathData="M54,54 m-11,0 a11,11 0 1,0 22,0 a11,11 0 1,0 -22,0z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M54,54 m-7,0 a7,7 0 1,0 14,0 a7,7 0 1,0 -14,0z" />
+</vector>

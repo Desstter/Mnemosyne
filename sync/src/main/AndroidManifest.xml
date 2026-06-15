@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- DeviceUsageWorker reads UsageStatsManager. Special permission granted
+         manually by the user in system Settings (opt-in); access is gated at
+         runtime by UsageAccessChecker. Declared here so the library states its
+         own requirement; the merger dedupes it with the app manifest. -->
+    <uses-permission
+        android:name="android.permission.PACKAGE_USAGE_STATS"
+        tools:ignore="ProtectedPermissions" />
+
+</manifest>

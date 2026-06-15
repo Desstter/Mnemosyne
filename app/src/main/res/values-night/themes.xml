@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Dark variant: avoids the white window flash before Compose draws
+         when the system is in dark mode. -->
+    <style name="Theme.Mnemosyne" parent="android:Theme.Material.NoActionBar" />
+</resources>
